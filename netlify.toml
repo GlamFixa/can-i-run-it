@@ -1,0 +1,5 @@
+[build]
+  publish = "can-i-run-it"
+
+[functions]
+  directory = "netlify/functions"
