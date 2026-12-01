@@ -1,0 +1,5 @@
+# The site lives in the can-i-run-it/ subfolder: a single static index.html
+# plus a Netlify Function. There is no framework, package manager, or build step.
+[build]
+  publish = "can-i-run-it"
+  functions = "can-i-run-it/netlify/functions"
